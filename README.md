@@ -299,6 +299,7 @@ Every credential from these platforms is tracked in the tracker linked above.
 - [ZenML](https://github.com/zenml-io/zenml) - Pipeline framework that spans classic ML and agent workflows.
 - [Feast](https://github.com/feast-dev/feast) - Open-source feature store for serving ML features consistently.
 - [DVC](https://github.com/treeverse/dvc) - Version control for data, models, and ML experiments.
+- [NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway) - Open-source CLI and conformance samples for independently verifying signed AI evidence archives.
 
 ## Cost and FinOps
 
