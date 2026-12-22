@@ -250,6 +250,7 @@ Every credential from these platforms is tracked in the tracker linked above.
 
 ## AI Gateways and Routing
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed Go (Kratos) and React self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [LiteLLM](https://github.com/BerriAI/litellm) - AI gateway that exposes 100+ LLM APIs in one format with cost tracking and guardrails.
 - [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Fast AI gateway with routing, retries, caching, and built-in guardrails.
 - [Agent Router](https://github.com/theagentrouter/agent-router) - Envoy Gateway-based project for unified, policy-controlled access to GenAI services.
