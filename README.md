@@ -114,6 +114,7 @@ Free courses, learning paths and official tutorials from FAANG, Big Tech and the
 - [Claude Academy](https://academy.claude.com/) - Anthropic's renamed learning hub for working and building with Claude, hosting AI Fluency and capabilities courses. Free certificate.
 - [Anthropic courses catalog (Skilljar)](https://anthropic.skilljar.com/) - Full catalog of free Anthropic courses on Claude, Claude Code, the API, MCP, and agents with completion certificates. Free certificate.
 - [Model Context Protocol: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) - Follow-on course on advanced MCP features such as sampling, transports, and production concerns. Free certificate.
+- [AI Cert Exams — Free Claude Certification Practice Test](https://aicertexams.com/free-claude-practice-test-no-signup) - Free 20-question, no-signup diagnostic test and domain study guides covering Claude certifications (CCA-F/CCAR-F, CCA-P, CCDV-F, CCD-P).
 
 ### Oracle
 
